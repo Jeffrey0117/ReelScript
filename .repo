@@ -411,5 +411,11 @@
   ],
   "uses": [
     "whisper-kit"
-  ]
+  ],
+  "box": {
+    "node": "22",
+    "build": "npm run build",
+    "built": "frontend/build",
+    "start": "node server.js"
+  }
 }
